@@ -1,0 +1,8 @@
+name = "fadstore-showcase"
+main = "src/index.js"
+compatibility_date = "2026-11-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fadstore-showcase-db"
+database_id = "GANTI_DENGAN_DATABASE_ID"
