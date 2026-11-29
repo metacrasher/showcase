@@ -5,4 +5,4 @@ compatibility_date = "2026-11-30"
 [[d1_databases]]
 binding = "DB"
 database_name = "fadstore-showcase-db"
-database_id = "GANTI_DENGAN_DATABASE_ID"
+database_id = "2ab3889a-589f-47d0-86cd-9f5715893ae6"
