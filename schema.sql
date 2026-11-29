@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS products (
+ id TEXT PRIMARY KEY, title TEXT NOT NULL, url TEXT NOT NULL,
+ image TEXT, created_at INTEGER NOT NULL
+);
